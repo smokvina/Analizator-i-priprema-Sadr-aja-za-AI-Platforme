@@ -1,0 +1,5 @@
+{
+  "name": "Analizator Sadržaja (Content Analyzer)",
+  "description": "An AI-powered tool to analyze text content, generate FAQs, and provide content strategy recommendations in multiple languages.",
+  "requestFramePermissions": []
+}
