@@ -13,6 +13,7 @@ const getHeaders = (lang: string) => {
         upgradedText: 'Upgraded Text (AI Version)',
         faq: 'FAQ (Frequently Asked Questions)',
         analysis: 'Content Analysis',
+        contentRewrite: 'Content Rewrite & Optimization',
         recommendations: 'AI Recommendations'
       };
     case 'es':
@@ -20,6 +21,7 @@ const getHeaders = (lang: string) => {
         upgradedText: 'Texto Mejorado (Versión IA)',
         faq: 'Preguntas Frecuentes (FAQ)',
         analysis: 'Análisis de Contenido',
+        contentRewrite: 'Reescritura y Optimización de Contenido',
         recommendations: 'Recomendaciones de IA'
       };
     case 'de':
@@ -27,6 +29,7 @@ const getHeaders = (lang: string) => {
         upgradedText: 'Verbesserter Text (KI-Version)',
         faq: 'Häufig gestellte Fragen (FAQ)',
         analysis: 'Inhaltsanalyse',
+        contentRewrite: 'Inhaltsüberarbeitung & Optimierung',
         recommendations: 'KI-Empfehlungen'
       };
     case 'fr':
@@ -34,6 +37,7 @@ const getHeaders = (lang: string) => {
         upgradedText: 'Texte Amélioré (Version IA)',
         faq: 'Foire Aux Questions (FAQ)',
         analysis: 'Analyse de Contenu',
+        contentRewrite: 'Réécriture et Optimisation du Contenu',
         recommendations: 'Recommandations IA'
       };
     case 'hr':
@@ -42,6 +46,7 @@ const getHeaders = (lang: string) => {
         upgradedText: 'Unaprijeđeni Tekst (AI verzija)',
         faq: 'Često Postavljana Pitanja (FAQ)',
         analysis: 'Analiza Sadržaja',
+        contentRewrite: 'Prepravak i Optimizacija Sadržaja',
         recommendations: 'Preporuke za AI'
       };
   }
@@ -75,6 +80,12 @@ You are an expert content analyst and editor. Your task is to analyze the provid
 - **Style:** [Analysis of style. Highlight key descriptors in **bold**.]
 - **Key Topics:** [List of key topics]
 - **Target Audience:** [Description of target audience. Highlight key descriptors in **bold**.]
+
+## ${headers.contentRewrite}
+[Rewrite the original content with the following improvements. The output below should be the new, improved version of the complete content.
+- **Tone:** Shift the tone to be engaging, professional, and direct.
+- **Readability:** Simplify complex sentences and improve the structure for online readability (use subheadings and bullet points).
+- **SEO Optimization:** Naturally integrate the most important keywords from your analysis.]
 
 ## ${headers.recommendations}
 - [Provide a bulleted list of specific recommendations on aspects of the content that an AI might struggle with. Focus on creativity, nuance, and strategy.]

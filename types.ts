@@ -12,17 +12,20 @@ export interface UserLocation {
 }
 
 interface GroundingWebSource {
-  uri: string;
+  // fix: Made uri optional to align with the @google/genai library type.
+  uri?: string;
   title: string;
 }
 
 interface GroundingMapsSource {
-    uri: string;
+    // fix: Made uri optional to align with the @google/genai library type and its usage in the app.
+    uri?: string;
     title: string;
     placeAnswerSources?: {
         reviewSnippets?: {
-            uri: string;
-            title: string;
+            // fix: Made uri and title optional to align with the @google/genai library type and their usage in the app.
+            uri?: string;
+            title?: string;
             text: string;
         }[];
     }[];

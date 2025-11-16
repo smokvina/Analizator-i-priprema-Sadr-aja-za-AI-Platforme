@@ -128,7 +128,7 @@ const App: React.FC = () => {
             <LanguageSelector selectedLanguage={language} onChange={setLanguage} disabled={isLoading}/>
             <ContentInput
               value={textContent}
-              onChange={(e) => setTextContent(e.target.value)}
+              onValueChange={setTextContent}
               onSubmit={handleSubmit}
               isLoading={isLoading}
             />
